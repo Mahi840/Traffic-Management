@@ -1,0 +1,405 @@
+{
+    "traffic_1": {
+        "lane1": {
+            "image_path": "D:\\sem8\\images\\data3\\data1\\lane1.jpg",
+            "data": {
+                "count": 2,
+                "types": {
+                    "car": 2
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\sem8\\images\\data3\\data1\\lane2.jpg",
+            "data": {
+                "count": 5,
+                "types": {
+                    "car": 5
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\sem8\\images\\data3\\data1\\lane3.jpg",
+            "data": {
+                "count": 13,
+                "types": {
+                    "car": 12,
+                    "motorcycle": 1
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\sem8\\images\\data3\\data1\\lane4.jpg",
+            "data": {
+                "count": 0,
+                "types": {}
+            }
+        }
+    },
+    "traffic_2": {
+        "lane1": {
+            "image_path": "D:\\sem8\\images\\data3\\data2\\lane1.jpg",
+            "data": {
+                "count": 8,
+                "types": {
+                    "car": 8
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\sem8\\images\\data3\\data2\\lane2.jpg",
+            "data": {
+                "count": 13,
+                "types": {
+                    "car": 13
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\sem8\\images\\data3\\data2\\lane3.jpg",
+            "data": {
+                "count": 12,
+                "types": {
+                    "car": 12
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\sem8\\images\\data3\\data2\\lane4.jpg",
+            "data": {
+                "count": 2,
+                "types": {
+                    "car": 2
+                }
+            }
+        }
+    },
+    "traffic_5": {
+        "lane1": {
+            "image_path": "D:\\count\\data3\\images5.jpeg",
+            "data": {
+                "count": 11,
+                "types": {
+                    "car": 11
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\count\\data3\\images6.jpeg",
+            "data": {
+                "count": 7,
+                "types": {
+                    "car": 6,
+                    "truck": 1
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\count\\data3\\images7.jpeg",
+            "data": {
+                "count": 15,
+                "types": {
+                    "car": 15
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\count\\data3\\images8.jpeg",
+            "data": {
+                "count": 12,
+                "types": {
+                    "motorcycle": 7,
+                    "car": 4,
+                    "truck": 1
+                }
+            }
+        }
+    },
+    "traffic_6": {
+        "lane1": {
+            "image_path": "D:\\count\\data3\\images9.jpeg",
+            "data": {
+                "count": 11,
+                "types": {
+                    "car": 11
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\count\\data3\\images10.jpeg",
+            "data": {
+                "count": 0,
+                "types": {}
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\count\\data3\\images11.jpeg",
+            "data": {
+                "count": 5,
+                "types": {
+                    "car": 4,
+                    "truck": 1
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\count\\data3\\images12.jpeg",
+            "data": {
+                "count": 4,
+                "types": {
+                    "car": 3,
+                    "truck": 1
+                }
+            }
+        }
+    },
+    "traffic_8": {
+        "lane1": {
+            "image_path": "D:\\count\\data3\\images17.jpeg",
+            "data": {
+                "count": 6,
+                "types": {
+                    "car": 6
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\count\\data3\\images18.jpeg",
+            "data": {
+                "count": 5,
+                "types": {
+                    "car": 4,
+                    "motorcycle": 1
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\count\\data3\\images19.jpeg",
+            "data": {
+                "count": 31,
+                "types": {
+                    "car": 31
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\count\\data3\\images21.jpeg",
+            "data": {
+                "count": 8,
+                "types": {
+                    "car": 6,
+                    "truck": 1,
+                    "motorcycle": 1
+                }
+            }
+        }
+    },
+    "traffic_4": {
+        "lane1": {
+            "image_path": "D:\\count\\data3\\images1.jpeg",
+            "data": {
+                "count": 6,
+                "types": {
+                    "car": 6
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\count\\data3\\images2.jpeg",
+            "data": {
+                "count": 20,
+                "types": {
+                    "car": 20
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\count\\data3\\images3.jpeg",
+            "data": {
+                "count": 11,
+                "types": {
+                    "car": 11
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\count\\data3\\images4.jpeg",
+            "data": {
+                "count": 21,
+                "types": {
+                    "car": 21
+                }
+            }
+        }
+    },
+    "traffic_11": {
+        "lane1": {
+            "image_path": "D:\\count\\data3\\L1.jpg",
+            "data": {
+                "count": 25,
+                "types": {
+                    "car": 24,
+                    "motorcycle": 1
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\count\\data3\\L2.jpg",
+            "data": {
+                "count": 42,
+                "types": {
+                    "car": 40,
+                    "truck": 2
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\count\\data3\\L3.jpg",
+            "data": {
+                "count": 33,
+                "types": {
+                    "car": 22,
+                    "motorcycle": 9,
+                    "truck": 2
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\count\\data3\\L4.jpg",
+            "data": {
+                "count": 54,
+                "types": {
+                    "car": 49,
+                    "motorcycle": 1,
+                    "truck": 4
+                }
+            }
+        }
+    },
+    "traffic_80": {
+        "lane1": {
+            "image_path": "D:\\images\\image_ (111).jpg",
+            "data": {
+                "count": 11,
+                "types": {
+                    "car": 10,
+                    "motorcycle": 1
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\images\\image_ (234).jpg",
+            "data": {
+                "count": 6,
+                "types": {
+                    "car": 5,
+                    "truck": 1
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\images\\image_ (9).jpg",
+            "data": {
+                "count": 8,
+                "types": {
+                    "car": 7,
+                    "motorcycle": 1
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\images\\image_ (95).jpg",
+            "data": {
+                "count": 9,
+                "types": {
+                    "car": 8,
+                    "motorcycle": 1
+                }
+            }
+        }
+    },
+    "traffic_77": {
+        "lane1": {
+            "image_path": "D:\\images\\image_ (235).jpg",
+            "data": {
+                "count": 8,
+                "types": {
+                    "car": 7,
+                    "truck": 1
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\images\\image_ (170).jpg",
+            "data": {
+                "count": 4,
+                "types": {
+                    "car": 2,
+                    "motorcycle": 2
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\images\\image_ (152).jpg",
+            "data": {
+                "count": 10,
+                "types": {
+                    "car": 7,
+                    "motorcycle": 2,
+                    "truck": 1
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\images\\image_ (239).jpg",
+            "data": {
+                "count": 4,
+                "types": {
+                    "truck": 1,
+                    "car": 3
+                }
+            }
+        }
+    },
+    "traffic_14": {
+        "lane1": {
+            "image_path": "D:\\sem8\\images\\image (158).jpg",
+            "data": {
+                "count": 6,
+                "types": {
+                    "car": 6
+                }
+            }
+        },
+        "lane2": {
+            "image_path": "D:\\sem8\\images\\image (345).jpg",
+            "data": {
+                "count": 10,
+                "types": {
+                    "car": 7,
+                    "motorcycle": 3
+                }
+            }
+        },
+        "lane3": {
+            "image_path": "D:\\sem8\\images\\image (335).jpg",
+            "data": {
+                "count": 25,
+                "types": {
+                    "motorcycle": 6,
+                    "car": 19
+                }
+            }
+        },
+        "lane4": {
+            "image_path": "D:\\sem8\\images\\image (470).jpg",
+            "data": {
+                "count": 8,
+                "types": {
+                    "car": 5,
+                    "motorcycle": 3
+                }
+            }
+        }
+    }
+}
